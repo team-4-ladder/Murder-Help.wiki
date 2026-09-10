@@ -1,8 +1,7 @@
 # Navigation
 
-- [Home](Home)
-- [ToDoList](ToDoList)
-- **회의록**
+## [Home](Home)
+## **회의록**
   - [1. 프로젝트 개요](01-프로젝트-개요)
   - [2. 도메인 및 UI/UX 설계](02-도메인-및-UI-UX-설계)
   - [3. Git 워크플로우](03-Git-워크플로우)
