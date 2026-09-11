@@ -8,4 +8,4 @@
 
 ---
 
-[🏠 Home](/Home) · [Develop →](/develop/Infra)
+[🏠 Home](Home) · [Develop →](Infra)
