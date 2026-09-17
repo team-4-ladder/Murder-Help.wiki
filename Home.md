@@ -30,7 +30,7 @@
 * **Service Flow:** [서비스 플로우 및 화면 기획](https://app.notion.com/p/teamsparta/MurderHelp-3d42dc3ef51480e9b3baff4c9e30f848)
 * **Frontend Specification:** [MurderHelp 홈페이지 와이어프레임 사양서](MurderHelp-홈페이지-와이어프레임-사양서)
 * **Infra & Deployment:** [CI/CD + AWS Infra Architecture](Infra)
-* **Database ERD:** ![Database ERD](https://github.com/user-attachments/assets/83b4966d-6e37-4ee8-afe5-eab4ae8f2074)
+* **Database ERD:** ![Database ERD]()
 
 ---
 
